@@ -1,0 +1,48 @@
+{
+  "note": "虚构数据，仅供离线检查。",
+  "searched": [
+    "Diabetes Care",
+    "Lancet Diabetes Endocrinol",
+    "Diabetologia"
+  ],
+  "section": "Results",
+  "tasks": {
+    "事件数": [
+      "first cardiovascular event"
+    ],
+    "观察时长": [
+      "median follow-up"
+    ]
+  },
+  "papers": [
+    {
+      "id": "D1",
+      "title": "Fictional cohort for local testing",
+      "year": 2025,
+      "journal": "Diabetes Care",
+      "status": "original",
+      "doi": "10.0000/fictitious-event-example",
+      "url": "https://example.org/fictional",
+      "checked": true,
+      "in_scope": true,
+      "blocks": [
+        {
+          "kind": "body",
+          "section": "Results",
+          "location": "Events 1",
+          "text": "During follow-up, twelve participants experienced a first cardiovascular event."
+        }
+      ]
+    }
+  ],
+  "selected": [
+    {
+      "id": "D1",
+      "task": "事件数",
+      "location": "Events 1",
+      "quote": "During follow-up, twelve participants experienced a first cardiovascular event.",
+      "use": "把首次事件的计数放在谓语前。",
+      "limit": "未说明观察时长，不能移用固定年数。"
+    }
+  ]
+}

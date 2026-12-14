@@ -1,0 +1,740 @@
+{
+  "metadata_source": "https://ftp.ncbi.nlm.nih.gov/pubmed/J_Entrez.txt",
+  "checked": "2026-12-14",
+  "profiles": {
+    "cv-genetics": {
+      "name": "心血管遗传学",
+      "use": "以跨性状 GWAS、共定位和共享基因为主，行为暴露只作背景。",
+      "journals": [
+        "Nat Genet",
+        "Nat Commun",
+        "Eur Heart J",
+        "Circulation",
+        "Nat Hum Behav",
+        "Circ Genom Precis Med",
+        "Am J Hum Genet",
+        "Nat Cardiovasc Res",
+        "Cardiovasc Res",
+        "Nature"
+      ]
+    },
+    "cardiology": {
+      "name": "心血管临床",
+      "use": "冠心病、卒中与复合心血管终点，重点看风险、随访和结局。",
+      "journals": [
+        "Eur Heart J",
+        "Circulation",
+        "J Am Coll Cardiol",
+        "JAMA Cardiol",
+        "Eur J Prev Cardiol",
+        "N Engl J Med",
+        "Lancet",
+        "JAMA",
+        "Eur J Heart Fail",
+        "J Am Heart Assoc"
+      ]
+    },
+    "vascular": {
+      "name": "心血管机制",
+      "use": "血管、心肌、细胞和组织证据，区分定位、关联和功能实验。",
+      "journals": [
+        "Circ Res",
+        "Cardiovasc Res",
+        "Nat Cardiovasc Res",
+        "Circulation",
+        "Arterioscler Thromb Vasc Biol",
+        "Eur Heart J",
+        "Nat Commun",
+        "J Clin Invest",
+        "Sci Transl Med",
+        "Nature"
+      ]
+    },
+    "diabetes": {
+      "name": "糖尿病临床",
+      "use": "糖尿病发生、分型、血糖控制和并发症的临床或队列结果。",
+      "journals": [
+        "Diabetes Care",
+        "Lancet Diabetes Endocrinol",
+        "Diabetologia",
+        "Diabetes",
+        "Diabetes Obes Metab",
+        "J Clin Endocrinol Metab",
+        "Cardiovasc Diabetol",
+        "Nat Med",
+        "JAMA",
+        "BMJ"
+      ]
+    },
+    "dm-genetics": {
+      "name": "糖尿病遗传学",
+      "use": "糖尿病易感位点、跨人群遗传效应、基因优选与胰岛注释。",
+      "journals": [
+        "Nat Genet",
+        "Diabetes",
+        "Diabetologia",
+        "Nat Commun",
+        "Nat Metab",
+        "Am J Hum Genet",
+        "Diabetes Care",
+        "Cell Metab",
+        "Nat Med",
+        "Nature"
+      ]
+    },
+    "cardiometabolic": {
+      "name": "糖尿病与心血管",
+      "use": "糖尿病患者的心血管事件和心代谢共病，兼顾专病和临床终点。",
+      "journals": [
+        "Diabetes Care",
+        "Eur Heart J",
+        "Circulation",
+        "Lancet Diabetes Endocrinol",
+        "Cardiovasc Diabetol",
+        "J Am Coll Cardiol",
+        "Diabetologia",
+        "Nat Med",
+        "JAMA Cardiol",
+        "Eur J Prev Cardiol"
+      ]
+    },
+    "metabolism": {
+      "name": "肥胖与代谢机制",
+      "use": "胰岛、脂肪组织、能量代谢与功能证据。",
+      "journals": [
+        "Nat Metab",
+        "Cell Metab",
+        "Diabetes",
+        "Nat Med",
+        "Diabetologia",
+        "Nat Commun",
+        "J Clin Invest",
+        "Lancet Diabetes Endocrinol",
+        "Cell Rep Med",
+        "Nature"
+      ]
+    },
+    "behaviour": {
+      "name": "行为与体力活动",
+      "use": "屏幕时间、加速度计、行为测量、久坐与结局。若主句报告遗传重叠，转心血管遗传学。",
+      "journals": [
+        "Nat Hum Behav",
+        "Br J Sports Med",
+        "Eur J Prev Cardiol",
+        "Nat Commun",
+        "Lancet Public Health",
+        "Int J Epidemiol",
+        "BMC Med",
+        "Nat Genet",
+        "Eur Heart J",
+        "JAMA Netw Open"
+      ]
+    },
+    "genomics": {
+      "name": "人类遗传学",
+      "use": "多性状、精细定位、不同祖源或多基因风险，结局不限单一疾病。",
+      "journals": [
+        "Nat Genet",
+        "Nat Commun",
+        "Am J Hum Genet",
+        "Nature",
+        "Nat Med",
+        "Cell Genom",
+        "Genome Med",
+        "Genome Biol",
+        "Nat Hum Behav",
+        "Nat Metab"
+      ]
+    },
+    "omics": {
+      "name": "多组学与基因优选",
+      "use": "基因与蛋白、表达、组织、细胞等多来源证据的交集与差异。",
+      "journals": [
+        "Nat Genet",
+        "Nat Commun",
+        "Nat Med",
+        "Genome Med",
+        "Cell Genom",
+        "Genome Biol",
+        "Nat Biotechnol",
+        "Cell Metab",
+        "Sci Transl Med",
+        "Nature"
+      ]
+    },
+    "population": {
+      "name": "人群与流行病学",
+      "use": "发病率、暴露梯度、队列比较、缺失数据与敏感性分析。",
+      "journals": [
+        "Int J Epidemiol",
+        "BMJ",
+        "Lancet Public Health",
+        "JAMA Intern Med",
+        "BMC Med",
+        "Am J Epidemiol",
+        "PLoS Med",
+        "JAMA Netw Open",
+        "Nat Hum Behav",
+        "EClinicalMedicine"
+      ]
+    },
+    "trial": {
+      "name": "临床干预与试验",
+      "use": "随机分组、主要与次要终点、绝对风险和不良事件，按专科调整前三刊。",
+      "journals": [
+        "N Engl J Med",
+        "Lancet",
+        "JAMA",
+        "BMJ",
+        "Nat Med",
+        "Eur Heart J",
+        "Circulation",
+        "Lancet Diabetes Endocrinol",
+        "Diabetes Care",
+        "Ann Intern Med"
+      ]
+    }
+  },
+  "journals": {
+    "Nat Genet": {
+      "title": "Nature Genetics",
+      "id": "9216904",
+      "issn": [
+        "1061-4036",
+        "1546-1718"
+      ],
+      "nlm": "Nature genetics",
+      "focus": "如何从位点筛选写到基因与跨表型证据",
+      "aliases": [
+        "Nature Genet"
+      ]
+    },
+    "Nat Commun": {
+      "title": "Nature Communications",
+      "id": "101528555",
+      "issn": [
+        "2041-1723"
+      ],
+      "nlm": "Nature communications",
+      "focus": "如何分层报告多性状关联与复核结果",
+      "aliases": [
+        "Nat Comms"
+      ]
+    },
+    "Nat Hum Behav": {
+      "title": "Nature Human Behaviour",
+      "id": "101697750",
+      "issn": [
+        "2397-3374"
+      ],
+      "nlm": "Nature human behaviour",
+      "focus": "如何限定行为测量、暴露和人群",
+      "aliases": [
+        "Nature Human Behavior"
+      ]
+    },
+    "Nature": {
+      "title": "Nature",
+      "id": "0410462",
+      "issn": [
+        "0028-0836",
+        "1476-4687"
+      ],
+      "nlm": "Nature",
+      "focus": "如何在多组结果后凝练共性",
+      "aliases": []
+    },
+    "Nat Med": {
+      "title": "Nature Medicine",
+      "id": "9502015",
+      "issn": [
+        "1078-8956",
+        "1546-170X"
+      ],
+      "nlm": "Nature medicine",
+      "focus": "如何从队列结果过渡到临床意义",
+      "aliases": []
+    },
+    "Nat Metab": {
+      "title": "Nature Metabolism",
+      "id": "101736592",
+      "issn": [
+        "2522-5812"
+      ],
+      "nlm": "Nature metabolism",
+      "focus": "如何串联代谢表型和组织证据",
+      "aliases": []
+    },
+    "Nat Cardiovasc Res": {
+      "title": "Nature Cardiovascular Research",
+      "id": "9918284280206676",
+      "issn": [
+        "2731-0590"
+      ],
+      "nlm": "Nature cardiovascular research",
+      "focus": "如何区分心血管遗传与功能证据",
+      "aliases": []
+    },
+    "Eur Heart J": {
+      "title": "European Heart Journal",
+      "id": "8006263",
+      "issn": [
+        "0195-668X",
+        "1522-9645"
+      ],
+      "nlm": "European heart journal",
+      "focus": "如何从危险因素写到心血管事件",
+      "aliases": [
+        "EHJ"
+      ]
+    },
+    "Circulation": {
+      "title": "Circulation",
+      "id": "0147763",
+      "issn": [
+        "0009-7322",
+        "1524-4539"
+      ],
+      "nlm": "Circulation",
+      "focus": "如何并列临床终点与效应估计",
+      "aliases": []
+    },
+    "Cardiovasc Res": {
+      "title": "Cardiovascular Research",
+      "id": "0077427",
+      "issn": [
+        "0008-6363",
+        "1755-3245"
+      ],
+      "nlm": "Cardiovascular research",
+      "focus": "如何将血管或心肌实验与结论对应",
+      "aliases": []
+    },
+    "J Am Coll Cardiol": {
+      "title": "Journal of the American College of Cardiology",
+      "id": "8301365",
+      "issn": [
+        "0735-1097",
+        "1558-3597"
+      ],
+      "nlm": "Journal of the American College of Cardiology",
+      "focus": "如何交代人群、时点和临床终点",
+      "aliases": [
+        "JACC"
+      ]
+    },
+    "Circ Res": {
+      "title": "Circulation Research",
+      "id": "0047103",
+      "issn": [
+        "0009-7330",
+        "1524-4571"
+      ],
+      "nlm": "Circulation research",
+      "focus": "如何区分转录关联与机制验证",
+      "aliases": []
+    },
+    "JAMA Cardiol": {
+      "title": "JAMA Cardiology",
+      "id": "101676033",
+      "issn": [
+        "2380-6583",
+        "2380-6591"
+      ],
+      "nlm": "JAMA cardiology",
+      "focus": "如何报告绝对风险和相对风险",
+      "aliases": []
+    },
+    "Lancet": {
+      "title": "The Lancet",
+      "id": "2985213R",
+      "issn": [
+        "0140-6736",
+        "1474-547X"
+      ],
+      "nlm": "Lancet (London, England)",
+      "focus": "如何并列主要及安全性终点",
+      "aliases": []
+    },
+    "JAMA": {
+      "title": "JAMA",
+      "id": "7501160",
+      "issn": [
+        "0098-7484",
+        "1538-3598"
+      ],
+      "nlm": "JAMA",
+      "focus": "如何交代分母、效应量及置信区间",
+      "aliases": []
+    },
+    "N Engl J Med": {
+      "title": "The New England Journal of Medicine",
+      "id": "0255562",
+      "issn": [
+        "0028-4793",
+        "1533-4406"
+      ],
+      "nlm": "The New England journal of medicine",
+      "focus": "如何报告预设终点与事件数",
+      "aliases": [
+        "NEJM"
+      ]
+    },
+    "BMJ": {
+      "title": "The BMJ",
+      "id": "8900488",
+      "issn": [
+        "0959-8138",
+        "1756-1833"
+      ],
+      "nlm": "BMJ (Clinical research ed.)",
+      "focus": "如何限定观察性估计和稳健性结果",
+      "aliases": []
+    },
+    "Diabetes": {
+      "title": "Diabetes",
+      "id": "0372763",
+      "issn": [
+        "0012-1797",
+        "1939-327X"
+      ],
+      "nlm": "Diabetes",
+      "focus": "如何报告胰岛功能、代谢表型与基因证据",
+      "aliases": []
+    },
+    "Diabetes Care": {
+      "title": "Diabetes Care",
+      "id": "7805975",
+      "issn": [
+        "0149-5992",
+        "1935-5548"
+      ],
+      "nlm": "Diabetes care",
+      "focus": "如何定义糖尿病、并发症和随访窗口",
+      "aliases": []
+    },
+    "Diabetologia": {
+      "title": "Diabetologia",
+      "id": "0006777",
+      "issn": [
+        "0012-186X",
+        "1432-0428"
+      ],
+      "nlm": "Diabetologia",
+      "focus": "如何比较分型、队列与病程",
+      "aliases": []
+    },
+    "Lancet Diabetes Endocrinol": {
+      "title": "The Lancet Diabetes & Endocrinology",
+      "id": "101618821",
+      "issn": [
+        "2213-8587",
+        "2213-8595"
+      ],
+      "nlm": "The lancet. Diabetes & endocrinology",
+      "focus": "如何并列血糖与临床获益终点",
+      "aliases": []
+    },
+    "Cardiovasc Diabetol": {
+      "title": "Cardiovascular Diabetology",
+      "id": "101147637",
+      "issn": [
+        "1475-2840"
+      ],
+      "nlm": "Cardiovascular diabetology",
+      "focus": "如何比较糖尿病患者的心血管结局",
+      "aliases": []
+    },
+    "Diabetes Obes Metab": {
+      "title": "Diabetes, Obesity and Metabolism",
+      "id": "100883645",
+      "issn": [
+        "1462-8902",
+        "1463-1326"
+      ],
+      "nlm": "Diabetes, obesity & metabolism",
+      "focus": "如何写血糖和体重的联合变化",
+      "aliases": []
+    },
+    "J Clin Endocrinol Metab": {
+      "title": "The Journal of Clinical Endocrinology & Metabolism",
+      "id": "0375362",
+      "issn": [
+        "0021-972X",
+        "1945-7197"
+      ],
+      "nlm": "The Journal of clinical endocrinology and metabolism",
+      "focus": "如何报告临床内分泌指标与分层",
+      "aliases": [
+        "JCEM"
+      ]
+    },
+    "Cell Metab": {
+      "title": "Cell Metabolism",
+      "id": "101233170",
+      "issn": [
+        "1550-4131",
+        "1932-7420"
+      ],
+      "nlm": "Cell metabolism",
+      "focus": "如何逐步引出代谢机制实验",
+      "aliases": []
+    },
+    "Eur J Prev Cardiol": {
+      "title": "European Journal of Preventive Cardiology",
+      "id": "101564430",
+      "issn": [
+        "2047-4873",
+        "2047-4881"
+      ],
+      "nlm": "European journal of preventive cardiology",
+      "focus": "如何写生活方式暴露与事件风险",
+      "aliases": []
+    },
+    "J Am Heart Assoc": {
+      "title": "Journal of the American Heart Association",
+      "id": "101580524",
+      "issn": [
+        "2047-9980"
+      ],
+      "nlm": "Journal of the American Heart Association",
+      "focus": "如何写亚组与心血管结局",
+      "aliases": [
+        "JAHA"
+      ]
+    },
+    "Am J Hum Genet": {
+      "title": "American Journal of Human Genetics",
+      "id": "0370475",
+      "issn": [
+        "0002-9297",
+        "1537-6605"
+      ],
+      "nlm": "American journal of human genetics",
+      "focus": "如何区分变异、基因及跨祖源信号",
+      "aliases": [
+        "AJHG"
+      ]
+    },
+    "Circ Genom Precis Med": {
+      "title": "Circulation Genomic and Precision Medicine",
+      "id": "101714113",
+      "issn": [
+        "2574-8300"
+      ],
+      "nlm": "Circulation. Genomic and precision medicine",
+      "focus": "如何把遗传信号放回具体心血管表型",
+      "aliases": []
+    },
+    "BMC Med": {
+      "title": "BMC Medicine",
+      "id": "101190723",
+      "issn": [
+        "1741-7015"
+      ],
+      "nlm": "BMC medicine",
+      "focus": "如何写人群异质性和敏感性分析",
+      "aliases": []
+    },
+    "Int J Epidemiol": {
+      "title": "International Journal of Epidemiology",
+      "id": "7802871",
+      "issn": [
+        "0300-5771",
+        "1464-3685"
+      ],
+      "nlm": "International journal of epidemiology",
+      "focus": "如何限定暴露、估计对象及偏倚",
+      "aliases": [
+        "IJE"
+      ]
+    },
+    "Br J Sports Med": {
+      "title": "British Journal of Sports Medicine",
+      "id": "0432520",
+      "issn": [
+        "0306-3674",
+        "1473-0480"
+      ],
+      "nlm": "British journal of sports medicine",
+      "focus": "如何比较行为测量方式与剂量反应",
+      "aliases": [
+        "BJSM"
+      ]
+    },
+    "Lancet Public Health": {
+      "title": "The Lancet Public Health",
+      "id": "101699003",
+      "issn": [
+        "2468-2667"
+      ],
+      "nlm": "The Lancet. Public health",
+      "focus": "如何报告人群负担与差异",
+      "aliases": []
+    },
+    "JAMA Netw Open": {
+      "title": "JAMA Network Open",
+      "id": "101729235",
+      "issn": [
+        "2574-3805"
+      ],
+      "nlm": "JAMA network open",
+      "focus": "如何精简队列结果与人群特征",
+      "aliases": []
+    },
+    "Nat Biotechnol": {
+      "title": "Nature Biotechnology",
+      "id": "9604648",
+      "issn": [
+        "1087-0156",
+        "1546-1696"
+      ],
+      "nlm": "Nature biotechnology",
+      "focus": "如何评价组学方法与基准数据",
+      "aliases": []
+    },
+    "Genome Med": {
+      "title": "Genome Medicine",
+      "id": "101475844",
+      "issn": [
+        "1756-994X"
+      ],
+      "nlm": "Genome medicine",
+      "focus": "如何关联组学证据与临床表型",
+      "aliases": []
+    },
+    "Genome Biol": {
+      "title": "Genome Biology",
+      "id": "100960660",
+      "issn": [
+        "1474-7596",
+        "1474-760X"
+      ],
+      "nlm": "Genome biology",
+      "focus": "如何报告分子注释与调控证据",
+      "aliases": []
+    },
+    "Cell Genom": {
+      "title": "Cell Genomics",
+      "id": "9918284260106676",
+      "issn": [
+        "2666-979X"
+      ],
+      "nlm": "Cell genomics",
+      "focus": "如何组合多组学定位证据",
+      "aliases": []
+    },
+    "Sci Transl Med": {
+      "title": "Science Translational Medicine",
+      "id": "101505086",
+      "issn": [
+        "1946-6234",
+        "1946-6242"
+      ],
+      "nlm": "Science translational medicine",
+      "focus": "如何交代实验与转化证据的界限",
+      "aliases": []
+    },
+    "J Clin Invest": {
+      "title": "Journal of Clinical Investigation",
+      "id": "7802877",
+      "issn": [
+        "0021-9738",
+        "1558-8238"
+      ],
+      "nlm": "The Journal of clinical investigation",
+      "focus": "如何将组织结果引向功能研究",
+      "aliases": [
+        "JCI"
+      ]
+    },
+    "Am J Epidemiol": {
+      "title": "American Journal of Epidemiology",
+      "id": "7910653",
+      "issn": [
+        "0002-9262",
+        "1476-6256"
+      ],
+      "nlm": "American journal of epidemiology",
+      "focus": "如何描述估计量与混杂调整",
+      "aliases": []
+    },
+    "PLoS Med": {
+      "title": "PLOS Medicine",
+      "id": "101231360",
+      "issn": [
+        "1549-1277",
+        "1549-1676"
+      ],
+      "nlm": "PLoS medicine",
+      "focus": "如何限定公共卫生研究的适用范围",
+      "aliases": []
+    },
+    "Eur J Heart Fail": {
+      "title": "European Journal of Heart Failure",
+      "id": "100887595",
+      "issn": [
+        "1388-9842",
+        "1879-0844"
+      ],
+      "nlm": "European journal of heart failure",
+      "focus": "如何区分心衰亚型与重复住院",
+      "aliases": []
+    },
+    "Arterioscler Thromb Vasc Biol": {
+      "title": "Arteriosclerosis, Thrombosis, and Vascular Biology",
+      "id": "9505803",
+      "issn": [
+        "1079-5642",
+        "1524-4636"
+      ],
+      "nlm": "Arteriosclerosis, thrombosis, and vascular biology",
+      "focus": "如何区分粥样硬化与血栓表型",
+      "aliases": [
+        "ATVB"
+      ]
+    },
+    "EClinicalMedicine": {
+      "title": "eClinicalMedicine",
+      "id": "101733727",
+      "issn": [
+        "2589-5370"
+      ],
+      "nlm": "EClinicalMedicine",
+      "focus": "如何整合多队列临床结果",
+      "aliases": []
+    },
+    "JAMA Intern Med": {
+      "title": "JAMA Internal Medicine",
+      "id": "101589534",
+      "issn": [
+        "2168-6106",
+        "2168-6114"
+      ],
+      "nlm": "JAMA internal medicine",
+      "focus": "如何解释临床人群中绝对效应",
+      "aliases": []
+    },
+    "Ann Intern Med": {
+      "title": "Annals of Internal Medicine",
+      "id": "0372351",
+      "issn": [
+        "0003-4819",
+        "1539-3704"
+      ],
+      "nlm": "Annals of internal medicine",
+      "focus": "如何限定疗效、风险和研究局限",
+      "aliases": []
+    },
+    "Cell Rep Med": {
+      "title": "Cell Reports Medicine",
+      "id": "101766894",
+      "issn": [
+        "2666-3791"
+      ],
+      "nlm": "Cell reports. Medicine",
+      "focus": "如何并列患者队列与实验结果",
+      "aliases": []
+    }
+  }
+}
