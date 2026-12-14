@@ -1,0 +1,31 @@
+{
+  "count": 2,
+  "source_ids": [
+    "A1",
+    "A2"
+  ],
+  "required": [
+    "12",
+    "40"
+  ],
+  "versions": [
+    {
+      "id": "V01",
+      "focus": "先限定分母",
+      "sources": [
+        "A1"
+      ],
+      "text": "Of the 40 sites surveyed, 12 recorded the event every year.",
+      "note": "先界定观察对象，适合前句有多个总数时。"
+    },
+    {
+      "id": "V02",
+      "focus": "先强调持续性",
+      "sources": [
+        "A2"
+      ],
+      "text": "The event recurred annually at 12 of the 40 sites surveyed.",
+      "note": "把持续性放在主句，适合上一句已交代研究对象。"
+    }
+  ]
+}

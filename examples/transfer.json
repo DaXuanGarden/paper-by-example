@@ -1,0 +1,68 @@
+{
+  "count": 3,
+  "source_ids": [
+    "A1",
+    "A2"
+  ],
+  "models": {
+    "A1": "At a false discovery rate below 1%, 14 sites showed a change.",
+    "A2": "The response persisted over three visits in eight participants."
+  },
+  "anchors": {
+    "每项实验的阈值": [
+      "FDR < 0.01"
+    ],
+    "覆盖范围": [
+      "at least two of the four experiments"
+    ],
+    "达标标志物": [
+      "12 markers",
+      "12 reached FDR"
+    ]
+  },
+  "versions": [
+    {
+      "id": "V01",
+      "focus": "阈值先行",
+      "text": "At FDR < 0.01, 12 markers showed associations in at least two of the four experiments.",
+      "note": "从上一句的阈值过渡。",
+      "sources": [
+        "A1"
+      ],
+      "uses": [
+        {
+          "id": "A1",
+          "quote": "At a false discovery rate below 1%",
+          "target": "At FDR < 0.01",
+          "move": "先给阈值，再报个数。"
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "focus": "分母先行",
+      "text": "Of the 80 candidate markers, 12 reached FDR < 0.01 in at least two of the four experiments.",
+      "note": "明确谁是分母。",
+      "sources": [
+        "original"
+      ]
+    },
+    {
+      "id": "V03",
+      "focus": "覆盖先行",
+      "text": "Associations in at least two of the four experiments were observed for 12 markers (FDR < 0.01).",
+      "note": "下一句可接具体标志物。",
+      "sources": [
+        "A2"
+      ],
+      "uses": [
+        {
+          "id": "A2",
+          "quote": "over three visits",
+          "target": "in at least two of the four experiments",
+          "move": "先报告覆盖范围，不推断时间趋势。"
+        }
+      ]
+    }
+  ]
+}

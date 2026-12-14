@@ -1,0 +1,63 @@
+# Paper by Example · 跟着范文学写作
+
+**读几句好论文，学会下一句怎么写。** 把你的范文、研究结果和想改的句子贴进对话。助手会挑出可以借的原话，讲清一处影响理解的选择，再给出能放回原段的净稿。
+
+An academic writing skill for close reading and revision. Compare published examples, see how wording changes a claim, and draft from your own evidence. The lesson and the revision stay in the conversation by default.
+
+[看对话示例](references/dialogue.md) · [逐句精读](references/example.md) · [多角度构思](references/variants.md) · [指定期刊检索](references/find-examples.md)
+
+## 看一次改写
+
+下面的例句和数据均为自拟。
+
+**作者**　范文写的是 “Of these, nine were associated with more than one trait.” 我上句同时提到 80 个位点和 36 个基因，其中 12 个基因在至少三种组织有显著关联。这句话怎么借？
+
+**助手**　最值得借的是 **Of …,** 先圈定分母。这里的 *these* 可能指位点，也可能指基因，写出 *of the 36 genes* 就清楚了。还有一个容易忽略的地方，范文里的 *more than* 不能直接接 *three*，那样会漏掉恰好三种组织的基因。
+
+> Of the 36 genes, 12 showed significant associations in at least three tissues.
+
+想换个角度，可以继续说“把跨组织这个发现放在前面，给两种开头”。说“用第二种，只要净稿”就只返回选定的正文。
+
+## 安装到 Codex
+
+先确认个人技能目录中还没有同名目录。以下命令使用 Git 下载到个人目录，不覆盖已有版本。
+
+```sh
+git clone https://github.com/DaXuanGarden/paper-by-example.git "${CODEX_HOME:-$HOME/.codex}/skills/paper-by-example"
+```
+
+也可以把仓库完整复制到支持 Agent Skills 的客户端，保留目录名 `paper-by-example`。在新对话中调用。
+
+> $paper-by-example 先读这些范文，挑最适合我第二段的两句。告诉我各借哪几个词，哪一处不能直接套用。比较两个收尾，最后给一版完整英文段落。
+
+| 想练什么 | 可以这样说 |
+|---|---|
+| 逐字推敲 | 逐句读 A1 到 A5，找出改变证据强度的词。暂时不用改我的稿子。 |
+| 头脑风暴 | 这个结果分别以人数、时间和结局开头，推荐一版，讲清取舍。 |
+| 组合范句 | 第一句借 A2 的分母，第二句借 A5 的转折，保留我原来的统计量。 |
+| 找新的写法 | 查指定期刊的十篇原始研究正文，找出怎样用一句话交代两个方法的交集，给出处。 |
+| 多版合稿 | 用 V01 的开头和 V03 的收尾，核对分母，只交一版正文。 |
+
+## 使用边界
+
+- 默认在对话中完成。只有明确要求文件时才生成相应文件。不会把历次交付格式当成固定偏好。
+- 先用作者提供的素材。外查依赖客户端可用的检索工具，仅用公开关键词，不向检索服务发送私人草稿。无法核读的正文不计入核读篇数。
+- 写法可以迁移，研究数字、适用范围、因果结论和引用须各自有依据。自拟例句与原文分开。保留统计限定，不用同义替换掩盖证据差异。
+- 日常写作不需要 Python、额外密钥或手填 JSON。若把此目录作为 Git 仓库，请把研究数据和未发表稿件放在仓库外。
+
+## 可选的本地检查
+
+在技能目录内用 Python 3.9 或以上版本运行。示例均为虚构数据，脚本只读本地文件，不访问网络。
+
+```sh
+python3 scripts/check_variants.py examples/two.json
+python3 scripts/check_variants.py examples/transfer.json
+python3 scripts/find_passages.py examples/passages.json
+python3 -B -m unittest discover -s scripts
+```
+
+- [两版示例](examples/two.json)检查编号、固定首句、必留短语和重复段落。见[多版构思](references/variants.md)。
+- [借鉴示例](examples/transfer.json)使用可选的 `models` 和 `uses` 对照来源、原文短语、改稿落点和借法。`anchors` 可约束数字与单位等连续短语。见[从范句到选句](references/transfer.md)。
+- [段落定位示例](examples/passages.json)演示在已取得的本地正文中定位候选段落、核对摘录和识别重复记录。见[选刊与原文核读](references/find-examples.md)。
+
+检查通过仅说明指定的文本条件符合要求。段落是否自然、来源是否可靠、研究设计是否支持某项主张，仍需对照原文和研究数据判断。

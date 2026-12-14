@@ -1,0 +1,90 @@
+{
+  "section": "Results",
+  "journals": [
+    "Fictional Journal"
+  ],
+  "tasks": {
+    "overlap": [
+      "also",
+      "same trait pair"
+    ],
+    "part": [
+      "of these"
+    ]
+  },
+  "papers": [
+    {
+      "id": "A1",
+      "title": "Example survey (fictional)",
+      "doi": "10.0000/fict.1",
+      "journal": "Fictional Journal",
+      "url": "https://example.org/a",
+      "year": 2024,
+      "status": "original",
+      "blocks": [
+        {
+          "kind": "caption",
+          "section": "Results",
+          "location": "Fig. 1",
+          "text": "Of these, four were also detected in both regions."
+        },
+        {
+          "kind": "body",
+          "section": "Results",
+          "location": "Overlap ¶2",
+          "text": "We identified 80 genes. Of these, 32 also met the threshold for the same trait pair."
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "title": "Example survey (fictional)",
+      "doi": "https://doi.org/10.0000/FICT.1",
+      "journal": "Fictional Journal",
+      "url": "https://example.org/b",
+      "year": 2024,
+      "status": "original",
+      "blocks": [
+        {
+          "kind": "caption",
+          "section": "Results",
+          "location": "Fig. 1",
+          "text": "Of these, four were also detected in both regions."
+        },
+        {
+          "kind": "body",
+          "section": "Results",
+          "location": "Overlap ¶2",
+          "text": "We identified 80 genes. Of these, 32 also met the threshold for the same trait pair."
+        }
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Abstract (fictional)",
+      "doi": "10.0000/fict.2",
+      "journal": "Fictional Journal",
+      "url": "https://example.org/a",
+      "year": 2024,
+      "status": "original",
+      "blocks": [
+        {
+          "kind": "abstract",
+          "section": "Results",
+          "location": "Fig. 1",
+          "text": "Of these, four were also detected in both regions."
+        }
+      ]
+    }
+  ],
+  "selected": [
+    {
+      "id": "A1",
+      "task": "overlap",
+      "location": "Overlap ¶2",
+      "quote": "Of these, 32 also met the threshold for the same trait pair",
+      "use": "将分母移至前句",
+      "limit": "两种证据须支持同一对"
+    }
+  ]
+}

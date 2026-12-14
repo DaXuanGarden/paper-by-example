@@ -1,0 +1,55 @@
+:root {
+  color-scheme: light;
+  --page:#fffefa; --ink:#192f3a; --heading:#15394a; --muted:#465964;
+  --link:#075d60; --accent:#8b2f48; --surface:#eff6f4; --rule:#b6cccc;
+  --mark:#ffe29a; --marked:#422c08; --key:#286969;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme:dark;
+    --page:#111b23; --ink:#e0e9ef; --heading:#f6fafc; --muted:#b3c5d1;
+    --link:#8cdfd3; --accent:#ffadbe; --surface:#1c2d37; --rule:#45606b;
+    --mark:#634812; --marked:#fff5cb; --key:#80cec6;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --page:#111b23; --ink:#e0e9ef; --heading:#f6fafc; --muted:#b3c5d1;
+  --link:#8cdfd3; --accent:#ffadbe; --surface:#1c2d37; --rule:#45606b;
+  --mark:#634812; --marked:#fff5cb; --key:#80cec6;
+}
+* {box-sizing:border-box}
+html,body{background-color:var(--page);color:var(--ink)}
+body{max-width:935px;margin:auto;padding:clamp(18px,4vw,48px) clamp(18px,5vw,62px) 6em;font:16px/1.82 system-ui,"PingFang SC","Microsoft YaHei","Droid Sans Fallback",sans-serif;overflow-wrap:anywhere}
+h1,h2,h3{line-height:1.45;color:var(--heading);margin:1.55em 0 .45em;text-wrap:pretty}
+h1{font-size:clamp(25px,4vw,35px);margin-top:.35em}
+h2{border-top:1px solid var(--rule);padding-top:1em;font-size:clamp(21px,3vw,25px)}
+h3{font-size:1.13em}
+p{margin:.58em 0}article{padding:1.15em 0;border-bottom:1px solid var(--rule)}
+[id]{scroll-margin-top:16px}
+article:target,.pick,.choice{background:var(--surface);padding:1em 1.15em;border-radius:8px;margin:.8em 0}
+article:target,:focus-visible{outline:2px solid var(--key);outline-offset:3px}
+small,.origin{color:var(--muted);font-size:.92em}
+a,a:visited{color:var(--link);text-underline-offset:.2em}
+mark{background-color:var(--mark);color:var(--marked);border-radius:.13em}
+nav,header,.theme{display:flex;flex-wrap:wrap;align-items:center;gap:.45em 1.25em}
+header{justify-content:space-between}
+.theme{border:1px solid var(--rule);border-radius:.55em;gap:0;overflow:hidden}
+.theme[hidden]{display:none}
+button{color:var(--link);background:var(--page);font:inherit;font-size:.88em;line-height:2.55;border:none;padding:0 .9em;cursor:pointer}
+button[aria-pressed="true"]{background:var(--link);color:var(--page);font-weight:bold}
+button:focus-visible{outline-offset:-4px;outline-color:currentColor}nav{margin:1.25em 0}nav a{font-weight:600}
+.orig,.english{font:normal 19px/1.62 Georgia,"Times New Roman",serif;color:var(--ink);white-space:pre-wrap}
+.english{font-size:clamp(19px,2.4vw,21px);border-left:3px solid var(--key);padding-left:1em}
+.pick small,b{color:var(--accent)}
+.table-wrap{max-width:100%;overflow:auto;margin:1.25em 0}table{border-collapse:collapse;font-size:.95em;width:100%;min-width:660px}
+th,td{border-bottom:1px solid var(--rule);text-align:left;vertical-align:top;padding:.65em}
+th{background:var(--surface);color:var(--heading)}td:first-child{white-space:nowrap}
+.pill{color:var(--key);letter-spacing:1.4px;font-weight:650;font-size:.83em}
+section>a{display:inline-block;margin:1em 0}li{margin:.6em 0}
+@media(max-width:520px){header{gap:0 .7em}nav{font-size:.94rem}body{line-height:1.7}.orig{font-size:18px}}
+@media print{
+  :root, :root[data-theme], :root:not([data-theme="light"]){color-scheme:light;--page:white;--ink:#131f27;--heading:#142633;--muted:#3a4651;--surface:#f0f3f5;--link:#075d60;--accent:#81273c;--rule:#ccc;--key:#204445;--mark:#ffedc8;--marked:#392606}
+  body{padding:0;font-size:10pt}.orig,.english{font-size:11pt}nav,section>a,.theme{display:none}
+  article,tr,.choice{break-inside:avoid}h2,h3{break-after:avoid}.table-wrap{overflow:visible}table{min-width:0;font-size:9pt}th,td{padding:4pt}
+}
