@@ -14,6 +14,19 @@
       "median follow-up"
     ]
   },
+  "supplied": [
+    {
+      "id": "1",
+      "text": "Participants were followed for a median of six months.",
+      "note": "中位时长不等同于固定观察窗。",
+      "links": {"观察时长": "保留中位数限定。"}
+    },
+    {
+      "id": "2",
+      "text": "The samples were stored overnight.",
+      "note": "方法段的操作时间不能用作随访时长。"
+    }
+  ],
   "papers": [
     {
       "id": "D1",
@@ -42,6 +55,7 @@
       "location": "Events 1",
       "quote": "During follow-up, twelve participants experienced a first cardiovascular event.",
       "use": "把首次事件的计数放在谓语前。",
+      "also": {"观察时长": "可以用时间短语开头，但还需报告具体时长。"},
       "limit": "未说明观察时长，不能移用固定年数。"
     }
   ]

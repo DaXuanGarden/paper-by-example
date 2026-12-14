@@ -6,6 +6,8 @@ An academic writing skill for close reading and revision. Compare published exam
 
 [看对话示例](references/dialogue.md) · [逐句精读](references/example.md) · [多角度构思](references/variants.md) · [指定期刊检索](references/find-examples.md) · [12 个方向的选刊顺序](references/journal-order.md)
 
+**每句话都有依据。** 先逐句读完自带素材，每个待写句分别比较 5–10 条范句，至少保留 3 条适用写法。看[逐句对照与不足时的处理](references/sentence-coverage.md)。
+
 ## 看一次改写
 
 下面的例句和数据均为自拟。
@@ -22,17 +24,17 @@ An academic writing skill for close reading and revision. Compare published exam
 
 同一篇心血管论文，写跨性状遗传重叠时先查 Nature Genetics、Nature Communications 和 European Heart Journal。写随访终点时先查 European Heart Journal、Circulation 和 JACC。糖尿病并发症的临床结果从 Diabetes Care、The Lancet Diabetes & Endocrinology 和 Diabetologia 起步。
 
-> $paper-by-example 帮我写糖尿病患者的心血管结局。先查 3 刊，缺合适的随访时间和事件数写法时扩到 5 刊、10 刊。先讲最值得学的两句，再给净稿。
+> $paper-by-example 帮我写糖尿病患者的心血管结局。先查 5 刊，缺合适的随访时间和事件数写法时扩到 8 刊、10 刊。先讲最值得学的两句，再给净稿。
 
 作者可以指定“只查”或“优先查”。助手按缺口逐轮查找，分开报告期刊数、核读正文数和采用的范句数。实际检索由宿主的联网工具完成，无法核对原文时会说明。选刊顺序按写作任务拟定，分区与影响因子需另行查证。
 
 ## 安装到 Codex
 
-解压便携包后，在包含 paper-by-example 文件夹的目录运行以下命令。若已有同名目录，先比较版本并保留自己的改动。
+新安装可直接运行以下命令。已有同名目录时先比较版本并保留自己的改动。
 
 ```sh
 dest="${CODEX_HOME:-$HOME/.codex}/skills"
-mkdir -p "$dest" && test ! -e "$dest/paper-by-example" && cp -R paper-by-example "$dest/"
+mkdir -p "$dest" && test ! -e "$dest/paper-by-example" && git clone https://github.com/DaXuanGarden/paper-by-example.git "$dest/paper-by-example"
 ```
 
 也可以把仓库完整复制到支持 Agent Skills 的客户端，保留目录名 `paper-by-example`。在新对话中调用。
@@ -71,6 +73,6 @@ python3 -B -m unittest discover -s scripts
 - [借鉴示例](examples/transfer.json)使用可选的 `models` 和 `uses` 对照来源、原文短语、改稿落点和借法。`anchors` 可约束数字与单位等连续短语。见[从范句到选句](references/transfer.md)。
 - [段落定位示例](examples/passages.json)演示在已取得的本地正文中定位候选段落、核对摘录和识别重复记录。见[选刊与原文核读](references/find-examples.md)。
 
-[分轮示例](examples/journal-review.json)已查前三刊、核读一篇，目标两篇，所以下一轮只给第 4、5 刊和可用的 PubMed 期刊筛选式。
+[分轮示例](examples/journal-review.json)已查前三刊、核读一篇，下一步会给出第 4、5 刊和 PubMed 筛选式。单句材料不足会独立显示。
 
 检查通过仅说明指定的文本条件符合要求。段落是否自然、来源是否可靠、研究设计是否支持某项主张，仍需对照原文和研究数据判断。
