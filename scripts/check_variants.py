@@ -7,25 +7,32 @@ from pathlib import Path
 from difflib import SequenceMatcher
 from itertools import combinations
 
+if __package__:
+    from .literal import contains, normal, sentences
+else:
+    from literal import contains, normal, sentences
 
-def contains(text, part):
-    """Literal excerpt with word and numeric boundaries, ignoring whitespace runs."""
-    if not isinstance(text, str) or not isinstance(part, str) or not any(c.isalnum() for c in part):
-        return False
-    phrase = ' '.join(part.split())
-    left = r'(?<!\w)' if re.match(r'\w', phrase) else ''
-    right = r'(?!\w)' if re.search(r'\w$', phrase) else ''
-    if phrase[0].isdigit():
-        left += r'(?<!\d[., ])'
-    if phrase[-1].isdigit():
-        right += r'(?![., ]\d| ?[%‰])'
-    return bool(re.search(left + re.escape(phrase) + right, ' '.join(text.split())))
+
+def check_groups(groups, text, key):
+    """Check optional groups of literal phrases. Co-occurrence is not proof."""
+    if not isinstance(groups, dict):
+        return [f'{key} expected same_sentence object']
+    spans = list(sentences(text)) if groups else []
+    errors = []
+    for label, parts in groups.items():
+        if (not isinstance(label, str) or not label.strip() or not isinstance(parts, list)
+                or not all(isinstance(p, str) and p.strip() for p in parts)
+                or len({normal(p) for p in parts}) < 2):
+            errors.append(f'{key} expected two distinct phrases for same_sentence: {label}')
+        elif not any(all(contains(span, p) for p in parts) for span in spans):
+            errors.append(f'{key} check same sentence: {label}')
+    return errors
 
 
 def check_transfer(data, draft, text):
     """Check optional source excerpts and required associations, not semantics."""
     key = draft['id']
-    errors = []
+    errors = check_groups(data.get('same_sentence', {}), text, key)
     for label, alternatives in data.get('anchors', {}).items():
         if not isinstance(alternatives, list) or not any(contains(text, a) for a in alternatives):
             errors.append(f'{key} check fact: {label}')

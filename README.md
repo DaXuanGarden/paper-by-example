@@ -1,12 +1,16 @@
 # Paper by Example · 跟着范文学写作
 
-**读几句好论文，学会下一句怎么写。** 把你的范文、研究结果和想改的句子贴进对话。助手会挑出可以借的原话，讲清一处影响理解的选择，再给出能放回原段的净稿。
+**读几句好论文，学会下一句怎么写。** 贴上范文和草稿。先找出读者容易误解的地方，再借范文调整论证顺序、打磨语言。默认在对话中讲清最值得改的一两处，给一版净稿。
 
 An academic writing skill for close reading and revision. Compare published examples, see how wording changes a claim, and draft from your own evidence. The lesson and the revision stay in the conversation by default.
 
-[看对话示例](references/dialogue.md) · [逐句精读](references/example.md) · [多角度构思](references/variants.md) · [指定期刊检索](references/find-examples.md) · [12 个方向的选刊顺序](references/journal-order.md)
+[两篇范文合写 Results](references/results.md) · [审阅与重组](references/editing.md) · [看对话示例](references/dialogue.md) · [逐句精读](references/example.md) · [多角度构思](references/variants.md) · [指定期刊检索](references/find-examples.md) · [12 个方向的选刊顺序](references/journal-order.md)
 
-**每句话都有依据。** 先逐句读完自带素材，每个待写句分别比较 5–10 条范句，至少保留 3 条适用写法。看[逐句对照与不足时的处理](references/sentence-coverage.md)。
+> $paper-by-example 帮我审阅这段 Results，改进逻辑，再润色。保留首句。指出最容易误读的一处，借一句范文说明改法，最后给一版英文。
+
+**也可以只做一步。** “只审阅”会给出具体位置、依据和改法。“只改逻辑”会说明哪些句子要调换、合并或保留。“只润色”会保留观点、事实和顺序。只要成稿可以直接说“只给净稿”。
+
+**需要借鉴范文时**，逐句读完自带素材，每个待写句分别比较 5–10 条范句，以至少 3 条适用写法为目标。看[逐句对照与不足时的处理](references/sentence-coverage.md)。
 
 ## 看一次改写
 
@@ -19,6 +23,16 @@ An academic writing skill for close reading and revision. Compare published exam
 > Of the 36 genes, 12 showed significant associations in at least three tissues.
 
 想换个角度，可以继续说“把跨组织这个发现放在前面，给两种开头”。说“用第二种，只要净稿”就只返回选定的正文。
+
+## 两篇范文各借一句，怎样写出例外
+
+> $paper-by-example 逐句读这两篇范文，用 ★ 标出最值得借的写法。保留第一句，讲清第二段中哪几项结果仍然显著，哪些例外必须保留。最后给两段英文，不另写补充结果。
+
+一篇写 *consistent estimates*，另一篇用 *In contrast* 引出例外。假如上句同时讲了方向和显著性，读者可能猜不出究竟哪一项例外。下面是[回放题 K](examples/results-replay.md)的一次实际回答节选，题中数据和范句均为自拟。
+
+> Plasma iron was the sole exception to directional agreement, and the interval for its Model B estimate included zero.
+
+*to directional agreement* 点明例外所在。作者只给了区间，句中也保留 *interval*。再看[敏感性分析的逐句示范](references/results.md)，了解怎样在换分母时合并句子。
 
 ## 到哪几本期刊学写法
 
@@ -58,11 +72,14 @@ mkdir -p "$dest" && test ! -e "$dest/paper-by-example" && git clone https://gith
 
 ## 可选的本地检查
 
+要比较两版的审稿质量，可用[编辑回放题](examples/editing-replay.md)做同题盲评。对比审阅是否准确、重排是否解决问题，以及净稿是否保留事实和原意。
+
 在技能目录内用 Python 3.9 或以上版本运行。示例均为虚构数据，脚本只读本地文件，不访问网络。
 
 ```sh
 python3 scripts/check_variants.py examples/two.json
 python3 scripts/check_variants.py examples/transfer.json
+python3 scripts/check_variants.py examples/results.json
 python3 scripts/find_passages.py examples/passages.json
 python3 scripts/journal_plan.py cv-genetics
 python3 scripts/journal_plan.py diabetes --review examples/journal-review.json --target 2
@@ -71,6 +88,7 @@ python3 -B -m unittest discover -s scripts
 
 - [两版示例](examples/two.json)检查编号、固定首句、必留短语和重复段落。见[多版构思](references/variants.md)。
 - [借鉴示例](examples/transfer.json)使用可选的 `models` 和 `uses` 对照来源、原文短语、改稿落点和借法。`anchors` 可约束数字与单位等连续短语。见[从范句到选句](references/transfer.md)。
+- [结果段示例](examples/results.json)的可选 `same_sentence` 字段给每组命名，列出至少两个不同的原样短语，要求同组短语在每版的同一句内出现。例如 `["initial model", "12 of the 30 outcomes"]`。没有这种硬性要求时省略此字段。脚本按常见句末标点和空段切分，特殊缩写可能误分。同句内的错配、否定及逻辑关系仍需人工核对。
 - [段落定位示例](examples/passages.json)演示在已取得的本地正文中定位候选段落、核对摘录和识别重复记录。见[选刊与原文核读](references/find-examples.md)。
 
 [分轮示例](examples/journal-review.json)已查前三刊、核读一篇，下一步会给出第 4、5 刊和 PubMed 筛选式。单句材料不足会独立显示。

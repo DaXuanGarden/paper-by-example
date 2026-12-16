@@ -1,0 +1,28 @@
+{
+  "count": 1,
+  "source_ids": ["A1", "B2"],
+  "models": {
+    "A1": "Of 40 markers tested, 16 met the threshold.",
+    "B2": "After correction, three of the five associations remained significant."
+  },
+  "same_sentence": {
+    "初筛分母": ["initial model", "12 of the 30 outcomes"],
+    "复核的两个并列计数": ["In the same sample", "second model", "same direction for nine of the 12", "significant associations for seven of the 12"],
+    "异常观测的分母": ["Outliers were detected", "six of the 12 outcomes"],
+    "剔除后的子集": ["For these six outcomes", "four associations", "second model", "remained significant after outlier removal"],
+    "残余异质性": ["Heterogeneity persisted", "five of the six outcomes"]
+  },
+  "versions": [
+    {
+      "id": "V01",
+      "focus": "两种模型的结果和敏感性分析",
+      "text": "The initial model identified associations with 12 of the 30 outcomes. In the same sample, the second model yielded estimates in the same direction for nine of the 12 outcomes and significant associations for seven of the 12.\n\nOutliers were detected for six of the 12 outcomes. For these six outcomes, the four associations initially significant in the second model remained significant after outlier removal. Heterogeneity persisted for five of the six outcomes.",
+      "note": "示例为自拟数据，两个计数之间的交集未知。",
+      "sources": ["A1", "B2"],
+      "uses": [
+        {"id": "A1", "quote": "Of 40 markers tested", "target": "12 of the 30 outcomes", "move": "明确初筛分母。"},
+        {"id": "B2", "quote": "remained significant", "target": "remained significant after outlier removal", "move": "把前后显著限定在初始显著的子集。"}
+      ]
+    }
+  ]
+}

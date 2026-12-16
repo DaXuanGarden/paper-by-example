@@ -4,13 +4,13 @@ import argparse
 import json
 import re
 import sys
-import unicodedata
 from pathlib import Path
 from urllib.parse import urlsplit
 
-
-def normal(s):
-    return " ".join(unicodedata.normalize("NFC", s).split())
+if __package__:
+    from .literal import contains, normal
+else:
+    from literal import contains, normal
 
 
 def clean(s):
@@ -152,9 +152,7 @@ def lookup(data):
             continue
         p=next(p for p in data['papers'] if p['id']==pid)
         blocks=[b for b in p["blocks"] if valid(b,section) and b["location"]==entry["location"]]
-        prefix=r"(?<!\w)" + (r"(?<!\d[.,])(?<!\d )" if quote[:1].isdigit() else "")
-        suffix=r"(?!\w)" + (r"(?![., ]\d|[%‰])" if quote[-1:].isdigit() else "")
-        if len(blocks)!=1 or not quote or not re.search(prefix+re.escape(quote)+suffix,normal(blocks[0]['text'])):
+        if len(blocks) != 1 or not contains(blocks[0]['text'], quote, strict_edges=True):
             errors.append(key+" check exact wording and paragraph")
         if not entry.get("limit","").strip() or not entry.get("use","").strip():
             errors.append(key+" state transfer and limit")
